@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+        background-color: #897fc6;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 40px;
+    }
+    #container{
+        background-color: #f5f3ff;
+        max-width: 600px;
+        margin: auto;
+        padding: 40px;
+        border-radius: 14px;
+    }
+    h1,#about,#skills,#actions,#hidden{
+        text-align: center;
+    }
+    
+    b,.skill{
+        color: #6d28d9;
+    }
+    .skill{
+        display: inline-block;
+        background-color: white;
+        padding: 8px 14px;
+        margin: 5px;
+        font-weight: bold;
+        border-radius: 8px;
+    }
+    button{
+        padding: 12px 18px;
+        margin: 20px 5px;
+        border-radius: 8px;
+        border: 0;
+        color: white;
+        background-color: #6d28d9;
+        font-weight: bold;
+    }
+    #hidden{
+        display: none;
+        background-color: white;
+        padding: 16px;
+        border-radius: 8px;
+    }
+    </style>
+</head>
+<body>
+    <div id="container">
+    <h1>Ayush</h1>
+    <p id="about">Hi! I am learning <b>MERN Stack</b> Development.</p>
+    <div id="skills">
+        <p class="skill">HTML</p>
+        <p class="skill">CSS</p>
+        <p class="skill">JavaScript</p>
+    </div>  
+    <div id="actions"> 
+        <button onclick="showAbout()">About Me</button>
+        <button onclick="showCertifications()">Certifications</button>
+        <button onclick="showContact()">Contact Me</button>
+        <button onclick="showProjects()">My Projects</button>
+    </div>     
+    <div id="hidden">   
+
+    </div>
+    </div>
+    <script>
+        let box = document.getElementById("hidden");
+        function showAbout(){
+            box.innerHTML = "I am learning MERN Stack Development.";
+            box.style.display = "block";
+        }
+        function showCertifications(){
+            box.innerHTML = "Java Full Stack Developer";
+            box.style.display = "block";
+        }
+        function showContact(){
+            box.innerHTML = "ayushgavande851@gmail.com";
+            box.style.display = "block";
+        }
+        function showProjects(){
+            box.innerHTML = "VBS";
+            box.style.display = "block";
+        }
+    </script>
+</body>
+</html>
